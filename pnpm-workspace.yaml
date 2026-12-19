@@ -1,3 +1,16 @@
-onlyBuiltDependencies:
-  - esbuild
-  - sharp
+allowBuilds:
+  esbuild: true
+  sharp: true
+overrides:
+  baseline-browser-mapping@>=2.0.0 <2.11.0: ^2.11.0
+  browserslist@<=4.28.6: ^4.28.7
+  css-what@>=2.0.0 <8.1.0: ^8.1.0
+  nanoid@<3.3.18: ^3.3.18
+  picomatch@<2.3.2: ^2.3.2
+  picomatch@>=4.0.0 <4.0.4: ^4.0.4
+  postcss-selector-parser@<6.1.5: ^6.1.5
+  postcss@<=8.5.22: ^8.5.23
+  semver@>=7.0.0 <7.8.6: ^7.8.6
+  sharp@<0.35.5: ^0.35.5
+  source-map-js@>=1.0.0 <1.2.2: ^1.2.2
+  yaml@>=2.0.0 <2.8.3: ^2.8.3

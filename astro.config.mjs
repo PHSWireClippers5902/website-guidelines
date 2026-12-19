@@ -17,32 +17,25 @@ export default defineConfig({
     sidebar: [
       {
         label: 'Swerve',
-        autogenerate: {
-          directory: 'swerve'
-        }
-      }, 
+        items: [{ autogenerate: { directory: 'swerve' } }],
+      },
       {
         label: 'Coding',
-        autogenerate: {
-          directory: 'coding'
-        }
-      }, 
+        items: [{ autogenerate: { directory: 'coding' } }],
+      },
       {
-      label: 'Website',
-      autogenerate: {
-        directory: 'website'
-      }
-    }, {
-      label: 'Communications',
-      autogenerate: {
-        directory: 'communications'
-      }
-    }, {
-      label: 'Reference',
-      autogenerate: {
-        directory: 'reference'
-      }
-    }, {
+        label: 'Website',
+        items: [{ autogenerate: { directory: 'website' } }],
+      },
+      {
+        label: 'Communications',
+        items: [{ autogenerate: { directory: 'communications' } }],
+      },
+      {
+        label: 'Reference',
+        items: [{ autogenerate: { directory: 'reference' } }],
+      },
+      {
       label: 'More Links',
       items: [
       // Add more links by copying and pasting! Make sure not to forget the comma...
